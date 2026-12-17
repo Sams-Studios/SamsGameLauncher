@@ -1,4 +1,4 @@
-# SAM'S GAME LAUNCHER
+﻿# SAM'S GAME LAUNCHER
 
 **Version 0.4.0 · Windows x64 · 7 Days to Die**
 
@@ -32,4 +32,5 @@ The original release report records 25 passing automated tests using simulated i
 
 ## License
 
-Pending owner approval. No open-source license has been granted by this preparation.
+Licensed under the MIT License. See the LICENSE file for details.
+

@@ -1,4 +1,4 @@
-# Sam's Game Launcher
+﻿# Sam's Game Launcher
 
 **v0.4.0 — compatibilidad con instalaciones Overhaul.**
 
@@ -50,4 +50,5 @@ Ejecuta `.\BUILD.ps1` desde Windows x64. Genera `releases\SamsGameLauncher-0.4.0
 
 ## Licencia
 
-Pendiente de aprobación por el titular. Esta preparación no concede una licencia de código abierto.
+Publicado bajo la licencia MIT. Consulta el archivo LICENSE para más información.
+
