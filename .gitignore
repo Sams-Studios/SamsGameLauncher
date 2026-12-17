@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+releases/
+*.exe
+*.spec
+.env
+.env.*
+profiles.json
+*.log
+.vscode/
+.idea/
